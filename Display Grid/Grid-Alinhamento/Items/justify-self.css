@@ -1,0 +1,14 @@
+/*
+
+JUSTIFY-SELF => Pega somente o item que foi selecionado e com isso vai fazer o alinhamento do item. 
+                Ele pega o eixo principal (horizontal).
+
+                STRETCH => vem como padrão
+
+                CENTER => posicionar ao centro
+
+                FLEX-START => posicionar em cima 
+
+                FLEX-END => posicionar em baixo
+
+*/

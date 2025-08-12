@@ -1,0 +1,36 @@
+/*
+GRID TEMPLATE COLUMNS => Ele serve pra criar colunas, determino quantas colunas eu quero e o tamanho.
+
+    - grid-template-columns: 100px 100px 100px; com pixels a medida trava na tela independente se a tela aumenta ou diminui.
+
+    - grid-template-columns: 20% 20% 20%; Adiciona porcentagem, se adapta conforme a tela se movimenta
+
+    - grid-template-columns: 1fr 1fr 1fr; Adiciona fração, dive as colunas em fração
+
+    - grid-template-columns: repeat(3, 1fr); Adciona fração tbm, jeito mais simplificado. 
+                              Primeiro número é a quantidade de colunas e o segundo é a unidade de medida que vai usar.
+
+
+GRID TEMPLATE COLUMNS => Podemos definir o valor mínimo e máximo de uma coluna ou até de todas as colunas.
+
+        grid-template-columns: minmax(200px, 1fr) 1fr 1fr; => valores entre parênteses é a coluna que vou mudar 
+                               sempre é necessário delimitar valores de mínimo e máximo.
+
+
+GRID TEMPLATE COLUMNS => Podemos também pedir para definir automáticamente o tamanho das nossas colunas.
+                         Primeiro parâmetro define quantas colunas eu vou ter.
+                         Segundo parâmetro define o tamanho mínimo r máximo.
+
+        - auto-fit => define automaticamente quantas colunas eu vou ter, se vai ser uma ou duas
+
+        ex:  grid-template-columns: repeat(auto-fit, minmax(100px, auto));
+
+PROPRIEDADES =>
+        grid-template-columns: 100px 100px 100px;
+        grid-template-columns: 20% 20% 20%;
+        grid-template-columns: 1fr 1fr 1fr;
+        grid-template-columns: repeat(3, 1fr);
+        grid-template-columns: minmax(200px, 1fr) 1fr 1fr;
+        grid-template-columns: repeat(auto-fit, minmax(100px, auto));
+
+*/

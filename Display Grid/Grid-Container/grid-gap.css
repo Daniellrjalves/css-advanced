@@ -1,0 +1,22 @@
+/*
+
+GRID GAP => Dentro do grid-gap temos duas propiedades (grid-row-gap) e (grid-column-gap)
+
+        GRID-ROW-GAP => Define qual que é a distância e espessura entre as linhas
+
+
+                       ex: grid-row-gap: 50px;
+
+
+        GRID-COLUMN-GAP => Define qual que é a distância e espessura entre as colunas
+
+
+                       ex:   grid-column-gap: 20px;
+
+
+        GRID-GAP => Aplica tanto pra linha quanto pra coluna 
+                                       (L)  (C)
+                        ex: grid-gap: 20px 90px; primeiro valor para linhas, segundo para colunas
+
+
+*/

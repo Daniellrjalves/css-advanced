@@ -1,0 +1,19 @@
+/*
+
+ALIGN-SELF => É parecido com align-items mas ele vai setar/colocar uma propriedade para apenas um item,
+              e posso colocar esse item onde eu determinar. E ele recebe propriedade para posicionar 
+              o item selcionado onde determinamos.  EIXO VERTICAL
+
+              STRETCH => vem como padrão
+
+              CENTER => posicionar ao centro
+
+              FLEX-START => posicionar em cima 
+
+              FLEX-END => posicionar em baixo
+
+
+
+
+
+*/

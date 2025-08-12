@@ -1,0 +1,14 @@
+/*
+
+FLEX-WRAP => Por padão o (flex-wrap) já vem com o valor (nowrap), e ele tem três parâmetros, opções, propriedade
+             ele é usado para quebra de linha 
+
+    NOWRAP => por padrão ele vem assim, sem quebra de linha
+
+    WRAP => ele quebra linha dentro de uma div, os itens se ajusta conforme o tamanho disponível
+
+    WRAP-REVERSE => vai quebrar linha mas os itens vão ficar de trás para frente
+
+
+
+*/

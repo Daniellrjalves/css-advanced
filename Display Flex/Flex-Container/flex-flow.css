@@ -1,0 +1,14 @@
+/*
+ 
+FLEX-FLOW => É uma forma mais rápida de usarmos o (flex-direction) e o (flex-wrap)
+             ele recebe três paramêtros ou propriedade.
+
+             ROW NOWRAP => é usada com flexbox ou grid quando você quer que os itens fiquem todos na mesma linha, 
+             sem quebra automática para a próxima linha. Itens na horizontal, não quebram para baixo.
+
+             ROW WRAP => Ela é usada para organizar elementos em linhas horizontais e 
+             permitir que eles quebrem para a próxima linha quando não couberem. Itens na horizontal, quebram para nova linha.
+
+             COLUNM NOWRAP => column nowrap é uma combinação de duas propriedades do Flexbox. Itens na vertical, sem efeito visível de wrap.
+
+*/

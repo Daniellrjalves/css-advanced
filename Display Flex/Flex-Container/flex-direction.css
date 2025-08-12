@@ -1,0 +1,13 @@
+/*
+
+ FLEX-DIRECTION => O flex direction tem quatro opções ou parâmetros
+
+    ROW => por padrão sempre será aplicado (row -> linha) começando da esquerda para a direita 
+
+    ROW-REVERSE => em linha na horinzontal mas começa da direita para a esqueda
+
+    COLUMN => posicionamento na vertical começando de cima para baixo 
+
+    COLUMN-REVERSE => posicionamento na vertical começando de baixo para cima 
+
+*/

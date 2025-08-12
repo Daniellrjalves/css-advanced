@@ -1,0 +1,21 @@
+/*
+
+ALIGN-CONTENT => Ele junta todo mundo no menor espaço possível e alinha mas os valores de
+                 height e width tem que estar bem definidos e tem que estar como (flex-wrap: wrap;), ele recebe alguns paramêtros e propriedades.
+
+        STRETCH => por padão se eu não colocar nada o (align-content) vem como (stretch)
+                   se eu nao definir nada ele vai esticar o item na tela 
+
+        FLEX-START => Ele junta todo mundo no menor espaço possível e alinha no início
+
+        FLEX-END => Ele junta todo mundo no menor espaço possível e alinha no final
+
+        CENTER => Ele junta todo mundo no menor espaço possível e alinha ao centro
+
+        SPACE-BETWEEN => Espaçamento entre os itens
+
+        SPACE-AROUND => Espaçamento em volta de todos itens
+
+
+
+*/

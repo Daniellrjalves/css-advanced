@@ -1,0 +1,12 @@
+/*
+
+FLEX => O fle é um atalho para ( flex-basis, flex-grow e flex-shrink)
+
+ex: flex: 100px 4 4 ;
+
+    Primeiro parâmetro => flex-basis
+
+    Primeiro parâmetro => flex-grow
+
+    Primeiro parâmetro => flex-shrink
+*/

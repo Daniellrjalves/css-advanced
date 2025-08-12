@@ -1,0 +1,11 @@
+/*
+GRID-ROW => No grid-row eu posso determinar aonde que um item começa e aonde ele termina,
+               nas LINHAS.
+
+grid-row-start: 1; - começa na linha 1
+grid-row-end: 4; - termina na linha 4
+grid-row: 1/4; - primeiro parâmetro e onde vai começar(start) e o segundo onde termina(end)
+    
+
+
+*/

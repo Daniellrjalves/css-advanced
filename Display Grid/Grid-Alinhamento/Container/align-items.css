@@ -1,0 +1,17 @@
+/*
+ALIGN-ITEMS => Ele vai alinhar os itens baseado no eixo secundário e ele recebe alguns parâmetros e propriedades.
+
+        STRETCH => por padão se eu não colocar nada o (align-items) vem como (stretch)
+                   se eu nao definir nada ele vai esticar o item na tela 
+
+        FLEX-START => Alinha no início
+
+        FLEX-END => Alinha no final
+
+        CENTER => Alinha ao centro
+
+
+
+
+
+*/

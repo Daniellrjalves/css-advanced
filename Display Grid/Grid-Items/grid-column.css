@@ -1,0 +1,15 @@
+/*
+GRID-COLUMN => No grid-column eu posso determinar aonde que um item começa e aonde ele termina,
+               na COLUNA. E pode receber parâmetros como Start,
+               End, numeros
+
+
+grid-column-start: 1; - determino no próprio item o inicio
+
+grid-column-end: 4; - determino no próprio item o final
+
+grid-column-end: 1/4; - esse é um atalho, o primeiro parâmetro é onde vai começar e o outro onde termina NA COLUNA (start/end)
+
+
+
+*/

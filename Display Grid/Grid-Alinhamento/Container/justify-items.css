@@ -1,0 +1,21 @@
+/*
+
+JUSTIFY-CONTENT => Ele serve para justificar o itens sempre no eixo principal e recebe 5 parâmetros ou propriedade.
+
+    MAIN AXIS => Eixo principal
+    CROSS => Eixo secundário
+
+        FLEX-START => alinha no início
+
+        FLEX-END => alinha no final
+
+        CENTER => alinha ao centro
+
+        SPACE-BETWEEN => Cria espaçamento entre os itens
+
+        SPACE-AROUND => Cria espaçamento em volta de todo o item
+
+
+
+
+*/
